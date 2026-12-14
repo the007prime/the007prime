@@ -169,8 +169,6 @@ My engineering principles:
 
 ---
 
----
-
 ## LeetCode Statistics
 
 <div align="center">
