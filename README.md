@@ -169,6 +169,11 @@ My engineering principles:
 
 ---
 
+## LEETCODE
+<br/><br/>
+
+![LeetCode Stats](https://jacoblin.cool<the007prime>?theme=dark&font=Karma)
+
 ## Contributions
 
 <div align="center">
