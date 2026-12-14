@@ -174,7 +174,7 @@ My engineering principles:
 <div align="center">
 
 <a href="https://leetcode.com/u/the007prime/">
-  <img src="https://leetcard.jacoblin.cool/the007prime?theme=gruvbox&font=JetBrains%20Mono&border=0&ext=heatmap" alt="LeetCode statistics and contribution heatmap"/>
+<img src="https://leetcard.jacoblin.cool/the007prime?theme=gruvbox&font=JetBrains%20Mono&border=0&ext=heatmap&v=2" alt="LeetCode statistics and contribution heatmap"/>
 </a>
 
 </div>
